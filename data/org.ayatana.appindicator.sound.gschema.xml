@@ -1,0 +1,19 @@
+<schemalist>
+    <schema id="org.ayatana.appindicator.sound" path="/org/ayatana/appindicator/sound/" gettext-domain="ayatana-appindicator-sound">
+        <key name="blacklisted-media-players" type="as">
+            <summary>A list of applications blacklisted from the sound menu</summary>
+            <default>[]</default>
+            <description>Each media player which abides by the MPRIS2 spec will automatically appear in the menu. This array should contain the desktop file names (minus .desktop suffix) of applications which do not want to be included in the sound menu.</description>
+        </key>
+        <key name="warning-volume-enabled" type="b">
+            <default>true</default>
+            <summary>Whether or not to show high volume warnings.</summary>
+            <description>If enabled, a confirmation dialog will be presented to the user if a headphone is connected, audio is playing, the user attempts to set the volume higher than -8.0 dB and the user has not indicated approval in the last 20 hours, including across indicator restarts.</description>
+        </key>
+        <key name="warning-volume-approved-until" type="x">
+            <default>0</default>
+            <summary>Until when high volume is approved.</summary>
+            <description>The UTC Unix timestamp in microseconds at which the current high-volume approval expires. A value of zero means that high volume has not been approved.</description>
+        </key>
+    </schema>
+</schemalist>

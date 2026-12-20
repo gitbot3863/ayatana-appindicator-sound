@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Ayatana Appindicator Sound
+_Comment=Sound settings and media player controls
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/ayatana-appindicator-sound
+OnlyShowIn=MATE;XFCE;Budgie;
+NoDisplay=true
+StartupNotify=false
+Terminal=false

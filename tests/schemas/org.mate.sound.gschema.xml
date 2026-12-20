@@ -1,0 +1,7 @@
+<schemalist>
+    <schema id="org.mate.sound" path="/org/mate/desktop/sound/">
+        <key name="volume-overamplifiable" type="b">
+            <default>false</default>
+        </key>
+    </schema>
+</schemalist>

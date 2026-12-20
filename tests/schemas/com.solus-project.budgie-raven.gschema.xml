@@ -1,0 +1,7 @@
+<schemalist>
+    <schema id="com.solus-project.budgie-raven" path="/com/solus-project/budgie-raven/">
+        <key name="allow-volume-overdrive" type="b">
+            <default>false</default>
+        </key>
+    </schema>
+</schemalist>

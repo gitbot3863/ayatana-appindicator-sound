@@ -1,0 +1,183 @@
+# Occitan translations for PACKAGE package.
+# Copyright (C) 2017 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Automatically generated, 2017.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-20 19:02+0100\n"
+"PO-Revision-Date: 2023-10-16 04:19+0000\n"
+"Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
+"Language-Team: Occitan <https://hosted.weblate.org/projects/ayatana-"
+"indicators/sound-applet/oc/>\n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.1-dev\n"
+
+#: src/indicator.c:161
+msgid "Volume (muted)"
+msgstr "Volum (silenci)"
+
+#: src/indicator.c:166
+#, c-format
+msgid "Volume (%d%%)"
+msgstr ""
+
+#: src/indicator.c:338
+msgid "Microphone Volume"
+msgstr "Volum del microfòn"
+
+#: src/indicator.c:551
+msgid "Unsupported desktop environment"
+msgstr ""
+
+#: src/indicator.c:551
+msgid ""
+"The Ayatana Sound Appindicator does not support opening sound settings on "
+"this desktop environment."
+msgstr ""
+
+#: src/indicator.c:806
+msgid "Choose Playlist"
+msgstr "Causir una lista de lectura"
+
+#: src/indicator.c:1059
+msgid "Volume (Headphones)"
+msgstr "Volum (Casc àudio)"
+
+#: src/indicator.c:1065
+msgid "Volume (Bluetooth)"
+msgstr "Volum (Bluetooth)"
+
+#: src/indicator.c:1071
+msgid "Volume (USB)"
+msgstr ""
+
+#: src/indicator.c:1077
+msgid "Volume (HDMI)"
+msgstr "Volum (HDMI)"
+
+#: src/indicator.c:1083
+msgid "Volume (Bluetooth headphones)"
+msgstr "Volum (Casc àudio Bluetooth)"
+
+#: src/indicator.c:1089
+msgid "Volume (USB headphones)"
+msgstr ""
+
+#: src/indicator.c:1095
+msgid "Volume (HDMI headphones)"
+msgstr "Volum (Casc àudio HDMI)"
+
+#: src/indicator.c:1101 src/indicator.c:1192 src/notification.c:102
+#: src/notification.c:380
+msgid "Volume"
+msgstr "Volum"
+
+#: src/indicator.c:1186
+msgid "Mute"
+msgstr "Copar lo son"
+
+#: src/indicator.c:1200
+msgid "Sound Settings..."
+msgstr ""
+
+#: src/indicator.c:1275 data/ayatana-appindicator-sound.desktop.intl:4
+msgid "Sound settings and media player controls"
+msgstr ""
+
+#: src/indicator.c:1276
+msgid "Sound"
+msgstr "Son"
+
+#: src/notification.c:107
+msgid "Allow volume above safe level?"
+msgstr ""
+
+#: src/notification.c:107
+msgid "High volume can damage your hearing."
+msgstr "Un volum naut pòt damatjar vòstra audicion."
+
+#: src/notification.c:283
+msgid "Speakers"
+msgstr "Nauts parlaires"
+
+#: src/notification.c:289
+msgid "Headphones"
+msgstr "Escotadors"
+
+#: src/notification.c:295
+msgid "Bluetooth headphones"
+msgstr "Casc àudio Bluetooth"
+
+#: src/notification.c:301
+msgid "Bluetooth speaker"
+msgstr "Naut-parlaire Bluetooth"
+
+#: src/notification.c:307
+msgid "Usb speaker"
+msgstr "Naut-parlaire USB"
+
+#: src/notification.c:313
+msgid "Usb headphones"
+msgstr "Casc àudio USB"
+
+#: src/notification.c:319
+msgid "HDMI speaker"
+msgstr "Naut-parlaire HDMI"
+
+#: src/notification.c:325
+msgid "HDMI headphones"
+msgstr "Casc àudio HDMI"
+
+#: src/notification.c:428
+msgid "OK"
+msgstr "D’acòrdi"
+
+#: src/notification.c:429
+msgid "Cancel"
+msgstr "Anullar"
+
+#: data/org.ayatana.appindicator.sound.gschema.xml:4
+msgid "A list of applications blacklisted from the sound menu"
+msgstr "Una lista de las aplicacions exclusas del menú son"
+
+#: data/org.ayatana.appindicator.sound.gschema.xml:6
+msgid ""
+"Each media player which abides by the MPRIS2 spec will automatically appear "
+"in the menu. This array should contain the desktop file names "
+"(minus .desktop suffix) of applications which do not want to be included in "
+"the sound menu."
+msgstr ""
+"Totes los lectors multimèdia que respèctan l’estandard MPRIS2 apreissaràn al "
+"menú. Aqueste tablèu deu conténer los noms des fichièrs (sens "
+"extension .desktop) de las aplicacions que devon pas èsser inclusas al menú "
+"son."
+
+#: data/org.ayatana.appindicator.sound.gschema.xml:10
+msgid "Whether or not to show high volume warnings."
+msgstr "Mostrar o pas los avertiments de volum naut."
+
+#: data/org.ayatana.appindicator.sound.gschema.xml:11
+msgid ""
+"If enabled, a confirmation dialog will be presented to the user if a "
+"headphone is connected, audio is playing, the user attempts to set the "
+"volume higher than -8.0 dB and the user has not indicated approval in the "
+"last 20 hours, including across indicator restarts."
+msgstr ""
+
+#: data/org.ayatana.appindicator.sound.gschema.xml:15
+msgid "Until when high volume is approved."
+msgstr ""
+
+#: data/org.ayatana.appindicator.sound.gschema.xml:16
+msgid ""
+"The UTC Unix timestamp in microseconds at which the current high-volume "
+"approval expires. A value of zero means that high volume has not been "
+"approved."
+msgstr ""

@@ -1,0 +1,7 @@
+polkit.addRule (function (action, subject)
+{
+    if (action.id == "org.ayatana.appindicator.sound.AccountsService.ModifyAnyUser" && subject.user == "lightdm")
+    {
+        return polkit.Result.YES;
+    }
+});
