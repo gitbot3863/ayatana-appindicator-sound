@@ -1277,6 +1277,7 @@ void indicatorSoundStart (IndicatorSound *self)
     g_signal_connect (self->pPrivate->pIndicator, "scroll-event", G_CALLBACK (onScrollEvent), self);
     updateIndicatorIcon (self);
     app_indicator_set_status (self->pPrivate->pIndicator, APP_INDICATOR_STATUS_ACTIVE);
+    app_indicator_set_ordering_index (self->pPrivate->pIndicator, 30);
 }
 
 GMenuModel* indicatorSoundGetMenu (IndicatorSound *self)
